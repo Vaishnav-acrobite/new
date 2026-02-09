@@ -1,0 +1,28 @@
+
+
+.admin__menu .level-3 > a {
+    color: #e3e3e3 !important;
+    font-weight: bold !important;
+    font-size: 1.4rem !important;
+    padding: 20px 20px 5px !important;
+    pointer-events: none; 
+}
+
+
+.admin__menu .level-4 > a {
+    font-size: 1.2rem !important; 
+    color: #b3adad !important;
+    padding: 8px 20px !important;
+}
+
+.admin__menu .level-4 > a:hover {
+    color: #ffffff !important;
+    text-decoration: none;
+    background: #4d4945 !important;
+}
+
+.admin__menu li[id*='consent_group'] > a strong::after {
+    content: " (Lite)";
+    color: #ff5501;
+    font-weight: bold;
+}

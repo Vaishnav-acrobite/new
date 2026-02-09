@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 be9c16ba09e274677ad6466845165e3012a5d435 dilshad <dilshadariyil343@gmail.com> 1770445091 +0530	clone: from bitbucket.org:acrobite/cookie-consent.git
+be9c16ba09e274677ad6466845165e3012a5d435 be9c16ba09e274677ad6466845165e3012a5d435 dilshad <dilshadariyil343@gmail.com> 1770445163 +0530	checkout: moving from main to feature/dilshad/folder_structure
+be9c16ba09e274677ad6466845165e3012a5d435 2a473d0a092ff10da93109de9d5b6e5333490011 dilshad <dilshadariyil343@gmail.com> 1770446145 +0530	commit: intial module commit
+2a473d0a092ff10da93109de9d5b6e5333490011 be9c16ba09e274677ad6466845165e3012a5d435 dilshad <dilshadariyil343@gmail.com> 1770453069 +0530	checkout: moving from feature/dilshad/folder_structure to main
+be9c16ba09e274677ad6466845165e3012a5d435 be9c16ba09e274677ad6466845165e3012a5d435 dilshad <dilshadariyil343@gmail.com> 1770459802 +0530	reset: moving to HEAD
+be9c16ba09e274677ad6466845165e3012a5d435 2a473d0a092ff10da93109de9d5b6e5333490011 dilshad <dilshadariyil343@gmail.com> 1770459806 +0530	merge feature/dilshad/folder_structure: Fast-forward
+2a473d0a092ff10da93109de9d5b6e5333490011 2a473d0a092ff10da93109de9d5b6e5333490011 dilshad <dilshadariyil343@gmail.com> 1770460309 +0530	checkout: moving from main to feature/dilshad/folder_structure
+2a473d0a092ff10da93109de9d5b6e5333490011 a35055a7435f7de08dd90af7b9600751f750756e dilshad <dilshadariyil343@gmail.com> 1770497001 +0530	commit: added cookie policy settings for enable/close and link to system config
+a35055a7435f7de08dd90af7b9600751f750756e 4fc812be90298824de65fa72a4ef5a309512966a Dilshad A <dilshad.a@acrobite.com> 1770497709 +0530	commit (amend): added cookie policy settings for enable/close and link to system config
+4fc812be90298824de65fa72a4ef5a309512966a 9acfac434c28e46a0e32ba5738ac63b7da27129c Dilshad A <dilshad.a@acrobite.com> 1770498353 +0530	commit: magento coding stantard applied

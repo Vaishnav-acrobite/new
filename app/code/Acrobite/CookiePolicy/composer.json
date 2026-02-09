@@ -1,0 +1,15 @@
+{
+    "name": "acrobite/module-cookie-policy",
+    "description": "Cookie Policy Management for Magento 2",
+    "type": "magento2-module",
+    "license": "proprietary",
+    "version": "1.0.0",
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Acrobite\\CookiePolicy\\": ""
+        }
+    }
+}

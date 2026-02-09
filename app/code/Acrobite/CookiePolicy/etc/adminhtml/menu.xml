@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Acrobite_CookiePolicy::cookie_policy" title="Acrobite" module="Acrobite_CookiePolicy" sortOrder="10" resource="Acrobite_CookiePolicy::cookie_policy"/>
+        
+        <add id="Acrobite_CookiePolicy::solutions" title="Solutions" module="Acrobite_CookiePolicy" sortOrder="10" parent="Acrobite_CookiePolicy::cookie_policy" resource="Acrobite_CookiePolicy::cookie_policy"/>
+
+        <add id="Acrobite_CookiePolicy::consent_group" title="Cookie Consent (GDPR)" module="Acrobite_CookiePolicy" sortOrder="10" parent="Acrobite_CookiePolicy::solutions" resource="Acrobite_CookiePolicy::cookie_policy"/>
+
+        <add id="Acrobite_CookiePolicy::cookie_heading" title="Cookie Consent" module="Acrobite_CookiePolicy" sortOrder="10" parent="Acrobite_CookiePolicy::consent_group" resource="Acrobite_CookiePolicy::cookie_policy"/>
+        
+        <add id="Acrobite_CookiePolicy::geoip_heading" title="Geo Ip Data" module="Acrobite_CookiePolicy" sortOrder="20" parent="Acrobite_CookiePolicy::consent_group" resource="Acrobite_CookiePolicy::cookie_policy"/>
+
+        <add id="Acrobite_CookiePolicy::cookies" title="Cookies" module="Acrobite_CookiePolicy" sortOrder="10" parent="Acrobite_CookiePolicy::cookie_heading" action="cookiepolicy/cookie/index" resource="Acrobite_CookiePolicy::cookie"/>
+        <add id="Acrobite_CookiePolicy::groups" title="Cookie Groups" module="Acrobite_CookiePolicy" sortOrder="20" parent="Acrobite_CookiePolicy::cookie_heading" action="cookiepolicy/group/index" resource="Acrobite_CookiePolicy::group"/>
+        <add id="Acrobite_CookiePolicy::logs" title="Cookie Consents Log" module="Acrobite_CookiePolicy" sortOrder="30" parent="Acrobite_CookiePolicy::cookie_heading" action="cookiepolicy/log/index" resource="Acrobite_CookiePolicy::log"/>
+        <add id="Acrobite_CookiePolicy::cookie_config" title="Configuration" module="Acrobite_CookiePolicy" sortOrder="40" parent="Acrobite_CookiePolicy::cookie_heading" action="adminhtml/system_config/edit/section/acrobite_cookiepolicy" resource="Acrobite_CookiePolicy::config"/>
+        <add id="Acrobite_CookiePolicy::cookie_upgrade" title="Upgrade Your Plan" module="Acrobite_CookiePolicy" sortOrder="50" parent="Acrobite_CookiePolicy::cookie_heading" action="cookiepolicy/index/index" resource="Acrobite_CookiePolicy::cookie_policy"/>
+
+        <add id="Acrobite_CookiePolicy::geoip_config" title="Configuration" module="Acrobite_CookiePolicy" sortOrder="10" parent="Acrobite_CookiePolicy::geoip_heading" action="adminhtml/system_config/edit/section/acrobite_geoip" resource="Acrobite_CookiePolicy::config"/>
+        <add id="Acrobite_CookiePolicy::geoip_upgrade" title="Upgrade Your Plan" module="Acrobite_CookiePolicy" sortOrder="20" parent="Acrobite_CookiePolicy::geoip_heading" action="cookiepolicy/index/index" resource="Acrobite_CookiePolicy::cookie_policy"/>
+    </menu>
+</config>
