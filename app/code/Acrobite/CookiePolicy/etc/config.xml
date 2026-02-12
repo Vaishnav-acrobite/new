@@ -6,6 +6,15 @@
                 <enabled>1</enabled>
                 <allow_close>1</allow_close>
             </general>
+            <log_cleaning>
+                <enabled>1</enabled>
+                <days_to_keep>30</days_to_keep>
+            </log_cleaning>
         </acrobite_cookiepolicy>
+        <acrobite_geoip>
+            <general>
+                <enabled>0</enabled>
+            </general>
+        </acrobite_geoip>
     </default>
 </config>

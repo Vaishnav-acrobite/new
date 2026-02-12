@@ -1,0 +1,17 @@
+{
+    "acr_cookie_consent_log": {
+        "column": {
+            "log_id": true,
+            "customer_name": true,
+            "customer_email": true,
+            "ip_address": true,
+            "consent_status": true,
+            "creation_time": true,
+            "customer_id": true,
+            "website": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}

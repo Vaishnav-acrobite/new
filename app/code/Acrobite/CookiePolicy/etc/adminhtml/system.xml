@@ -2,12 +2,14 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
     <system>
         <tab id="acrobite" translate="label" sortOrder="200">
-            <label>Acrobite Extentions</label>
+            <label>Acrobite Extensions</label>
         </tab>
+
         <section id="acrobite_cookiepolicy" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
             <label>Cookie Policy</label>
             <tab>acrobite</tab>
             <resource>Acrobite_CookiePolicy::config</resource>
+
             <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                 <label>General Settings</label>
                 <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
@@ -19,7 +21,24 @@
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                 </field>
             </group>
+
+            <group id="log_cleaning" translate="label" type="text" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Log Cleaning Settings (Auto-Delete)</label>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1">
+                    <label>Enable Auto-Cleanup</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="days_to_keep" translate="label" type="text" sortOrder="20" showInDefault="1">
+                    <label>Keep Logs for (Days)</label>
+                    <comment>Logs older than this number will be deleted by Cron.</comment>
+                    <validate>validate-number validate-greater-than-zero</validate>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+            </group>
         </section>
+
         <section id="acrobite_geoip" translate="label" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
             <label>Geo IP Data</label>
             <tab>acrobite</tab>

@@ -1,3 +1,17 @@
 <?xml version="1.0"?>
-<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
-</schema>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/db_schema.xsd">
+
+    <table name="acr_cookie_consent_log" resource="default" engine="innodb" comment="Cookie Consent Log">
+        <column xsi:type="int" name="log_id" unsigned="true" nullable="false" identity="true" comment="Log ID"/>
+        <column xsi:type="int" name="customer_id" unsigned="true" nullable="true" comment="Customer ID"/>
+        <column xsi:type="varchar" name="customer_name" length="255" nullable="true" comment="Name"/>
+        <column xsi:type="varchar" name="customer_email" length="255" nullable="true" comment="Email"/>
+         <column xsi:type="varchar" name="ip_address" length="50" nullable="true" comment="IP"/>
+        <column xsi:type="varchar" name="website" length="255" nullable="true" comment="Website"/>
+        <column xsi:type="timestamp" name="creation_time" on_update="false" nullable="false" default="CURRENT_TIMESTAMP" comment="Date"/>
+        <column xsi:type="text" name="consent_status" nullable="true" comment="Consent Status"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="log_id"/>
+        </constraint>
+    </table>
+</schema>        
